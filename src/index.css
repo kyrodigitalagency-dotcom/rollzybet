@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg-main: #3B2965;
-  --color-bg-card: #261a42;
-  --color-bg-panel: #302154;
-  --color-bg-input: #261a42;
+  --color-bg-main: #131524;
+  --color-bg-card: #0d0f1c;
+  --color-bg-panel: #1a1d30;
+  --color-bg-input: #090a14;
   --color-bg-button: #1475e1;
   --color-bg-button-hover: #428be5;
   --color-text-primary: #ffffff;
   --color-text-muted: #b1bad3;
-  --color-border: #4a357f;
+  --color-border: #22263d;
   --color-accent-green: #00e701;
   --color-accent-red: #ed4163;
 }
