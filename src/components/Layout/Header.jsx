@@ -14,8 +14,8 @@ const Header = ({ onMobileMenuToggle }) => {
           <Menu size={24} />
         </button>
         <div className="flex items-center">
-          {/* Fake Stake Logo */}
-          <span className="font-bold text-white text-2xl tracking-tight italic">RollzyBet</span>
+          {/* Logo */}
+          <img src="/logo.png" alt="RollzyBet" className="h-10 md:h-12 object-contain" />
         </div>
       </div>
 
